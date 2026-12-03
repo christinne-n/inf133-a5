@@ -34,4 +34,10 @@ export class SpotService {
     this.spots.push(spot);
     return this.saveSpots();
   }
+
+  //remove the spot at this index and save
+  deleteSpot(index: number) {
+    this.spots.splice(index, 1);
+    return this.saveSpots();
+  }
 }

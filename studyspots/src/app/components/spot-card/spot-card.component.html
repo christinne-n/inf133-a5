@@ -1,0 +1,14 @@
+<!--one card for one study spot-->
+<div class="spot-card">
+  <h3>{{spot.name}}</h3>
+  <p>{{spot.location}}</p>
+  <p>Noise: {{spot.noise}}</p>
+
+  <!--show yes or no instead of true or false-->
+  <p>WiFi:
+    @if (spot.wifi) { Yes } @else { No }
+  </p>
+  <p>Outlets:
+    @if (spot.outlets) { Yes } @else { No }
+  </p>
+</div>
