@@ -1,2 +1,34 @@
-<h2>Add a Spot</h2>
-<p>The add form will go here.</p>
+<h2>Add a Study Spot</h2>
+
+<!--each label's for matches its input's id so screen readers read the label-->
+<label for="name">Location name</label>
+<input id="name" [(ngModel)]="name">
+<label for="location">Location</label>
+<input id="location" [(ngModel)]="location">
+
+<!--dropdown so only these 3 noise values can be picked-->
+<label for="noise">Noise level</label>
+<select id="noise" [(ngModel)]="noise">
+  <option value="Quiet">Quiet</option>
+  <option value="Some noise">Some noise</option>
+  <option value="Loud">Loud</option>
+</select>
+
+<!--checkboxes set wifi and outlets to true or false-->
+<label>
+  <input type="checkbox" [(ngModel)]="wifi">
+  Has WiFi
+</label>
+
+<label>
+  <input type="checkbox" [(ngModel)]="outlets">
+  Has outlets
+</label>
+
+<!--calls addSpot() in the .ts file-->
+<button (click)="addSpot()">Add Spot</button>
+
+<!--only shows after the button is clicked-->
+@if (message != '') {
+  <p>{{message}}</p>
+}
