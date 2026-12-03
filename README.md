@@ -1,8 +1,8 @@
 # A5
 ## Authors
-Names: [student names here]
+Names: [Christine Nguyen , Timothy Le]
 
-Emails: [student emails here]
+Emails: [chrisln4@uci.edu, leth4@uci.edu]
 
 Note: the README template uses the word "app" to mean the "website" OR "mobile app" you build for this project.
 
