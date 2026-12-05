@@ -1,1 +1,21 @@
-/* You can add global styles to this file, and also import other style files */
+html:has(app-root.dark-mode) {
+  color-scheme: dark;
+  background-color: #17191d;
+  color: #f1f3f5;
+}
+
+app-root.dark-mode a {
+  color: #9dcbff;
+}
+
+app-root.dark-mode a:visited {
+  color: #d8baff;
+}
+
+html:has(app-root.large-text) {
+  font-size: 125%;
+}
+
+app-root.large-text :is(button, input, select, textarea) {
+  font-size: inherit;
+}

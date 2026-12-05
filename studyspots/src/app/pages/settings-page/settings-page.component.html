@@ -1,2 +1,23 @@
 <h2>Settings</h2>
-<p>Dark mode and large text will go here.</p>
+
+@if (settings(); as preferences) {
+  <label>
+    <input #darkMode type="checkbox" [checked]="preferences.darkMode" [disabled]="saving"
+      (change)="changeSetting('darkMode', darkMode)">
+    Enable dark mode
+  </label>
+
+  <label>
+    <input #largeText type="checkbox" [checked]="preferences.largeText" [disabled]="saving"
+      (change)="changeSetting('largeText', largeText)">
+    Enable large text
+  </label>
+
+  @if (saveFailed) {
+    <p role="alert">Could not save your settings. Try again.</p>
+  }
+} @else if (loadFailed()) {
+  <p role="alert">Could not load your settings. Reload the page to try again.</p>
+} @else {
+  <p role="status">Loading settings…</p>
+}
