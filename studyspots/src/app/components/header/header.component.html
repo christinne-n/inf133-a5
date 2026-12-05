@@ -1,11 +1,14 @@
 <!--reused header at the top of every page-->
 <header>
-  <h1>Study Spots</h1>
+  <div class="header-content">
+    <h1>Study Spots</h1>
 
-  <!--links to each page from app.routes.ts-->
-  <nav>
-    <a href="/">Browse</a>
-    <a href="/add">Add Spot</a>
-    <a href="/settings">Settings</a>
-  </nav>
+    <!--links to each page from app.routes.ts-->
+    <nav>
+      <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page"
+        [routerLinkActiveOptions]="{ exact: true }">Browse</a>
+      <a routerLink="/add" routerLinkActive="active" ariaCurrentWhenActive="page">Add Spot</a>
+      <a routerLink="/settings" routerLinkActive="active" ariaCurrentWhenActive="page">Settings</a>
+    </nav>
+  </div>
 </header>

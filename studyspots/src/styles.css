@@ -1,21 +1,61 @@
+html {
+  --page: #f6f6f2;
+  --surface: #eeeaea;
+  --text: #252b30;
+  --border: #aab6bc;
+  --blue-light: #e7eff3;
+  --link: #214f6d;
+  --content-width: 44rem;
+  background-color: var(--page);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
 html:has(app-root.dark-mode) {
   color-scheme: dark;
-  background-color: #17191d;
-  color: #f1f3f5;
-}
-
-app-root.dark-mode a {
-  color: #9dcbff;
-}
-
-app-root.dark-mode a:visited {
-  color: #d8baff;
+  --page: #0d0e10;
+  --surface: #22262b;
+  --text: #ffffff;
+  --border: #5f6b73;
+  --blue-light: #24343f;
+  --link: #86b9f3;
 }
 
 html:has(app-root.large-text) {
   font-size: 125%;
 }
 
-app-root.large-text :is(button, input, select, textarea) {
-  font-size: inherit;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+h2 {
+  margin: 0 0 1rem;
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--link);
+}
+
+button, input, select {
+  font: inherit;
+}
+
+button {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background-color: var(--surface);
+  color: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: var(--link);
 }

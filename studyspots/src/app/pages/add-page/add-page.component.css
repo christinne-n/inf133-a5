@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  max-width: 30rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+input[type='text'], select {
+  display: block;
+  width: 100%;
+  margin-bottom: 0.75rem;
+  padding: 0.3rem 0.5rem;
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  background-color: var(--surface);
+  color: inherit;
+}
+
+button {
+  margin-top: 0.5rem;
+  background-color: var(--blue-light);
+}
