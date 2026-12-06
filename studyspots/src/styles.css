@@ -1,3 +1,4 @@
+/*colors for the whole site saved as variables so dark mode can swap them*/
 html {
   --page: #f6f6f2;
   --surface: #eeeaea;
@@ -5,6 +6,7 @@ html {
   --border: #aab6bc;
   --blue-light: #e7eff3;
   --link: #214f6d;
+  /*max width so the page doesnt stretch too wide on big screens*/
   --content-width: 44rem;
   background-color: var(--page);
   color: var(--text);
@@ -12,6 +14,7 @@ html {
   line-height: 1.5;
 }
 
+/*dark mode colors, used when the dark-mode class is on the app*/
 html:has(app-root.dark-mode) {
   color-scheme: dark;
   --page: #0d0e10;
@@ -22,10 +25,12 @@ html:has(app-root.dark-mode) {
   --link: #86b9f3;
 }
 
+/*large text makes everything 25% bigger*/
 html:has(app-root.large-text) {
   font-size: 125%;
 }
 
+/*padding and borders count inside the width so things dont overflow*/
 * {
   box-sizing: border-box;
 }
@@ -43,10 +48,12 @@ a {
   color: var(--link);
 }
 
+/*make form stuff use the same font as the page*/
 button, input, select {
   font: inherit;
 }
 
+/*rounded buttons with a border instead of the default look*/
 button {
   padding: 0.3rem 0.75rem;
   border: 1px solid var(--border);
@@ -58,4 +65,13 @@ button {
 
 button:hover {
   border-color: var(--link);
+}
+
+/*google font for headings and nav links (from the google fonts site)*/
+/*used h1, h2, h3, nav a instead of the .playfair-display class and picked 600 for the weight*/
+h1, h2, h3, nav a {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
 }

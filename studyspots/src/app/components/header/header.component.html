@@ -5,6 +5,8 @@
 
     <!--links to each page from app.routes.ts-->
     <nav>
+      <!--routerLink switches pages without reloading, routerLinkActive underlines the page youre on-->
+      <!--exact is so browse is only underlined on the home page and not every page-->
       <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page"
         [routerLinkActiveOptions]="{ exact: true }">Browse</a>
       <a routerLink="/add" routerLinkActive="active" ariaCurrentWhenActive="page">Add Spot</a>

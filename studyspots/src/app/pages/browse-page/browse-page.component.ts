@@ -10,12 +10,11 @@ import { SpotCardComponent } from '../../components/spot-card/spot-card.componen
   styleUrl: './browse-page.component.css'
 })
 export class BrowsePageComponent {
-  //spots shown on this page
   spots: SpotData[] = [];
 
+  //get the spot service so this page can load and delete spots
   constructor(private spotService: SpotService) { }
 
-  //runs when the page opens
   ngOnInit() {
     //load saved spots then show them
     this.spotService.loadSpots().then(() => {
@@ -23,7 +22,6 @@ export class BrowsePageComponent {
     });
   }
 
-  //runs when a delete button is clicked
   deleteSpot(index: number) {
     //ask first so a spot isnt deleted by accident
     if (confirm('Delete ' + this.spots[index].name + '?')) {

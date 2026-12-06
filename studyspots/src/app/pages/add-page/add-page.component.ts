@@ -23,7 +23,6 @@ export class AddPageComponent {
   //get the spot service so this page can save spots
   constructor(private spotService: SpotService) { }
 
-  //runs when the page opens
   ngOnInit() {
     //load saved spots first so the new one gets added to them
     this.spotService.loadSpots();
@@ -31,20 +30,15 @@ export class AddPageComponent {
 
   //runs when the add spot button is clicked
   addSpot() {
-    //name is required
+    //name required
     if (this.name == '') {
       this.message = 'Please enter a spot name.';
       return;
     }
-
-    //make a spot from what was typed in the form
     var spot = new SpotData(this.name, this.location, this.wifi, this.outlets, this.noise);
-
-    //save it then show a message
+    //save then show a message
     this.spotService.addSpot(spot).then(() => {
       this.message = this.name + ' was saved!';
-
-      //clear the form
       this.name = '';
       this.location = '';
       this.noise = 'Quiet';

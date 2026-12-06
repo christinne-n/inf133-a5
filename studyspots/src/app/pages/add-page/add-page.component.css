@@ -1,8 +1,10 @@
+/*keeps the form from getting too wide*/
 :host {
   display: block;
   max-width: 30rem;
 }
 
+/*each label on its own line above its input*/
 label {
   display: block;
   margin-bottom: 0.25rem;

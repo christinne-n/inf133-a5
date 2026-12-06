@@ -1,3 +1,4 @@
+/*each spot is a card with a border and rounded corners*/
 .spot {
   margin-bottom: 0.75rem;
   padding: 0.75rem 1rem;
@@ -5,7 +6,7 @@
   border-radius: 8px;
   background-color: var(--surface);
 }
-
+/*space between the card info and the delete button*/
 .spot button {
   margin-top: 0.5rem;
   border-radius: 6px;

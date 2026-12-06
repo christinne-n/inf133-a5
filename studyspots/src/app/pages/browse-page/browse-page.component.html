@@ -1,13 +1,14 @@
 <h2>Browse Study Spots</h2>
 
-<!--message when there are no spots yet-->
 @if (spots.length == 0) {
   <p>No spots yet. <a href="/add">Add a spot</a> to get started.</p>
 }
 
 <!--one card for each spot, the card component is reused-->
 @for (spot of spots; track $index) {
+  <!--$index is the spot number in the list so delete knows which one to remove-->
   <div class="spot">
+    <!--[spot] sends this spot into the card-->
     <app-spot-card [spot]="spot"></app-spot-card>
     <button (click)="deleteSpot($index)">Delete</button>
   </div>

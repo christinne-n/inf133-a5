@@ -7,7 +7,6 @@ import { SpotData } from '../data/spot-data';
   providedIn: 'root'
 })
 export class SpotService {
-  //list of all the study spots
   spots: SpotData[] = [];
 
   constructor() { }
@@ -29,7 +28,6 @@ export class SpotService {
     return Preferences.set({ key: 'spots', value: JSON.stringify(this.spots) });
   }
 
-  //add a new spot and save
   addSpot(spot: SpotData) {
     this.spots.push(spot);
     return this.saveSpots();

@@ -9,5 +9,6 @@ import { SpotData } from '../../data/spot-data';
 })
 export class SpotCardComponent {
   //the spot this card shows, passed in from the browse page
+  //the ! means the browse page will always give it a spot
   @Input() spot!: SpotData;
 }

@@ -1,3 +1,4 @@
+/*light blue bar at the top*/
 header {
   background-color: var(--blue-light);
   border-bottom: 1px solid var(--border);
@@ -14,6 +15,7 @@ h1 {
   font-size: 1.625rem;
 }
 
+/*nav links in a row, they wrap to the next line on small screens*/
 nav {
   display: flex;
   flex-wrap: wrap;
@@ -31,6 +33,7 @@ nav a:hover {
   text-decoration: underline;
 }
 
+/*underline and background for the page youre on*/
 nav a.active {
   border-bottom-color: var(--link);
   background-color: var(--surface);

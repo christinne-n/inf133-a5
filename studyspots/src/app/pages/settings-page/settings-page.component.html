@@ -1,6 +1,8 @@
 <h2>Settings</h2>
 
+<!--only show the checkboxes after the settings load-->
 @if (settings(); as preferences) {
+  <!--#darkMode lets the .ts file check if this box is checked-->
   <label>
     <input #darkMode type="checkbox" [checked]="preferences.darkMode" [disabled]="saving"
       (change)="changeSetting('darkMode', darkMode)">
@@ -13,6 +15,7 @@
     Enable large text
   </label>
 
+  <!--role alert makes screen readers read the error out loud-->
   @if (saveFailed) {
     <p role="alert">Could not save your settings. Try again.</p>
   }
