@@ -19,6 +19,7 @@ cd studyspots
 npm ci
 npm start
 ```
+it should open http://localhost:4200 in a browser.
 
 3. How long, in hours, did it take you to complete this assignment?
 We spent around 6-8 hours to complete this assignment.
